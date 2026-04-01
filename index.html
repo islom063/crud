@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 55.1</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <div class="form-card">
+            <h2><i class="fas fa-user-plus"></i> Yangi foydalanuvchi</h2>
+            <div class="input-box">
+                <label>To'liq ism</label>
+                <input type="text" id="userName" placeholder="Masalan: Baxtiyorov Islom">
+            </div>
+            <div class="input-box">
+                <label>Telefon raqami</label>
+                <input type="text" id="userPhone" placeholder="+998 00 000 00 00">
+            </div>
+            <button id="addBtn" class="main-btn">Ro'yxatga qo'shish</button>
+            <button id="editBtn" class="main-btn edit">Ro'yxatni tahrirlash</button>
+        </div>
+
+        <div class="table-card">
+            <div class="table-header">
+                <h2><i class="fas fa-users"></i> Foydalanuvchilar listi</h2>
+                <span id="userCount">Jami: 0</span>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Foydalanuvchi</th>
+                            <th>Telefon</th>
+                            <th>Amallar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTableBody">
+
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="warn-modal">
+        <i class="fa-solid fa-xmark"></i>
+        <p>Diqqat formani to'ldiring !</p>
+    </div>
+    <script src="./js/app.js"></script>
+</body>
